@@ -1,3 +1,5 @@
+# Write a python program to find remainder when a number is divided by z
+
 a = 37
 b = 5
 print ("remainder when 37 is divided by 5 is", a % b)
