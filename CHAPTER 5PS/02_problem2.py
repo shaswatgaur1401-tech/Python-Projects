@@ -16,6 +16,6 @@ s.add(int(n))
 n = input("Enter number :")
 s.add(int(n))
 n = input("Enter number :")
-s.add(int(n))                   # Use SHIFT+ ALT+ DOWNARROW to duplicate something again and again
+s.add(int(n))                   # Use SHIFT + ALT + ↓ to duplicate something again and again
 
 print(s)
