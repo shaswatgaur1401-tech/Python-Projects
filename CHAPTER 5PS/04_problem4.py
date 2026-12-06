@@ -1,4 +1,4 @@
-# What will be the length of following set s:
+"What will be the length of following set s:"
 
 s = set()
 s.add(20)

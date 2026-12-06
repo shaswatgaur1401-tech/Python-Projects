@@ -1,4 +1,4 @@
-# Write a program to find the greatest of four numbers entered by the user
+"Write a program to find the greatest of four numbers entered by the user"
 
 a1 = int(input("Enter number 1: "))
 a2 = int(input("Enter number 2: "))

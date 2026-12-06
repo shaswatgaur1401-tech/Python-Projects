@@ -1,4 +1,4 @@
-# Write a program to find the sum of first n natural numbers using while loop.
+" Write a program to find the sum of first n natural numbers using while loop."
 
 n = int(input("Enter the value of n: "))
 

@@ -1,4 +1,5 @@
-# Write a program to greet all the person names stored in a list ‘lʼ and which starts with S
+" Write a program to greet all the person names stored in a list ‘lʼ and which starts with S"
+
 
 l = ["Harry", "Sohan", "Sachin", "Rahul"]
 

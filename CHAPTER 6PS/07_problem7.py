@@ -1,4 +1,4 @@
-# Write a program to find out whether a given post is talking about “Harry/harry” or not.
+" Write a program to find out whether a given post is talking about “Harry/harry” or not."
 
 post = input("Enter the post: ")
 

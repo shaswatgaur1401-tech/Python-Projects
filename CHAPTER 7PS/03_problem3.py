@@ -1,4 +1,5 @@
-# Attempt problem 1 using while loop
+" Attempt problem 1 using while loop "
+
 
 n = int(input("Enter a number: "))
 i = 1                                    # value of i means starting point of the loop
